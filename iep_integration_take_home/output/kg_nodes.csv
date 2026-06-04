@@ -1,0 +1,42 @@
+node_id,node_type,source_system,source_id,label
+student:frontline_like:RIVER_USD:FL-1001,Student,frontline_like,FL-1001,Ava Nguyen-Brooks
+staff:frontline_like:RIVER_USD:jordan.lee@riverusd.org,Staff,frontline_like,jordan.lee@riverusd.org,Jordan Lee
+accommodation:frontline_like:RIVER_USD:extended-time,Accommodation,frontline_like,extended-time,Extended time
+accommodation:frontline_like:RIVER_USD:preferential-seating,Accommodation,frontline_like,preferential-seating,Preferential seating
+student:frontline_like:RIVER_USD:FL-1002,Student,frontline_like,FL-1002,Liam Carter
+staff:frontline_like:RIVER_USD:priya.shah@riverusd.org,Staff,frontline_like,priya.shah@riverusd.org,Priya Shah
+accommodation:frontline_like:RIVER_USD:frequent-breaks,Accommodation,frontline_like,frequent-breaks,Frequent breaks
+accommodation:frontline_like:RIVER_USD:graphic-organizer,Accommodation,frontline_like,graphic-organizer,Graphic organizer
+student:frontline_like:RIVER_USD:FL-1003,Student,frontline_like,FL-1003,Maya Patel
+staff:frontline_like:RIVER_USD:jordan-lee,Staff,frontline_like,jordan-lee,Jordan Lee
+accommodation:frontline_like:RIVER_USD:visual-schedule,Accommodation,frontline_like,visual-schedule,Visual schedule
+accommodation:frontline_like:RIVER_USD:noise-reducing-headphones,Accommodation,frontline_like,noise-reducing-headphones,Noise-reducing headphones
+student:frontline_like:RIVER_USD:FL-1004,Student,frontline_like,FL-1004,Noah Kim
+accommodation:frontline_like:RIVER_USD:text-to-speech,Accommodation,frontline_like,text-to-speech,Text-to-speech
+student:frontline_like:RIVER_USD:FL-1006,Student,frontline_like,FL-1006,Casey Morgan
+staff:frontline_like:RIVER_USD:dana-brooks,Staff,frontline_like,dana-brooks,Dana Brooks
+accommodation:frontline_like:RIVER_USD:calculator,Accommodation,frontline_like,calculator,Calculator
+student:siras_like:0612345:SR-2001,Student,siras_like,SR-2001,Harper Stone
+staff:siras_like:0612345:morgan.diaz@bayview.example.org,Staff,siras_like,morgan.diaz@bayview.example.org,Morgan Diaz
+accommodation:siras_like:0612345:extended-time,Accommodation,siras_like,extended-time,Extended time
+accommodation:siras_like:0612345:calculator,Accommodation,siras_like,calculator,Calculator
+student:siras_like:0612345:SR-2003,Student,siras_like,SR-2003,Priya Anand
+staff:siras_like:0612345:taylor-brooks,Staff,siras_like,taylor-brooks,Taylor Brooks
+accommodation:siras_like:0612345:text-to-speech,Accommodation,siras_like,text-to-speech,Text-to-speech
+student:siras_like:0612345:SR-2004,Student,siras_like,SR-2004,Kayden Brooks
+staff:siras_like:0612345:sam.rivera@bayview.example.org,Staff,siras_like,sam.rivera@bayview.example.org,Sam Rivera
+accommodation:siras_like:0612345:frequent-breaks,Accommodation,siras_like,frequent-breaks,Frequent breaks
+student:frontline_like:RIVER_USD:FL-1005,Student,frontline_like,FL-1005,Sofia Reyes
+student:siras_like:0612345:SR-2002,Student,siras_like,SR-2002,Diego Ramirez
+accommodation:siras_like:0612345:preferential-seating,Accommodation,siras_like,preferential-seating,Preferential seating
+goal:frontline_like:RIVER_USD:FL-G-5001,Goal,frontline_like,FL-G-5001,Reading goal
+goal:frontline_like:RIVER_USD:FL-G-5002,Goal,frontline_like,FL-G-5002,Math goal
+goal:frontline_like:RIVER_USD:FL-G-5006,Goal,frontline_like,FL-G-5006,Math goal
+goal:siras_like:0612345:SR-2001:1:fb9c8360,Goal,siras_like,SR-2001:1:fb9c8360,Reading goal
+goal:siras_like:0612345:SR-2001:2:1555ba48,Goal,siras_like,SR-2001:2:1555ba48,Math goal
+goal:siras_like:0612345:SR-2001:2:e5c8cdb9,Goal,siras_like,SR-2001:2:e5c8cdb9,Math goal
+goal:siras_like:0612345:SR-2003:1:e5f9ded6,Goal,siras_like,SR-2003:1:e5f9ded6,Reading goal
+goal:siras_like:0612345:SR-2004:1:5d444821,Goal,siras_like,SR-2004:1:5d444821,Math goal
+goal:frontline_like:RIVER_USD:FL-G-5003,Goal,frontline_like,FL-G-5003,Behavior goal
+goal:frontline_like:RIVER_USD:FL-G-5005,Goal,frontline_like,FL-G-5005,Writing goal
+goal:siras_like:0612345:SR-2002:1:1b1a7035,Goal,siras_like,SR-2002:1:1b1a7035,Behavior goal

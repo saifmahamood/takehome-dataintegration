@@ -1,0 +1,135 @@
+{
+  "batchId": "fl-490180f3",
+  "sourceSystem": "frontline_like",
+  "status": "applied_with_warnings",
+  "files": [
+    {
+      "path": "data/frontline_like/current/frontline_students_2026-06-01.csv",
+      "rowsRead": 7
+    },
+    {
+      "path": "data/frontline_like/current/frontline_goals_2026-06-01.csv",
+      "rowsRead": 7
+    }
+  ],
+  "counts": {
+    "studentsRead": 7,
+    "studentsValid": 5,
+    "studentsInvalid": 2,
+    "goalsRead": 7,
+    "goalsValid": 3,
+    "goalsInvalid": 4,
+    "studentsCreated": 1,
+    "studentsUpdated": 3,
+    "studentsInactivated": 1,
+    "goalsCreated": 0,
+    "goalsUpdated": 3,
+    "goalsInactivated": 2
+  },
+  "criticalErrors": [
+    {
+      "code": "MISSING_STUDENT_ID",
+      "entityType": "student",
+      "row": 8,
+      "message": "Row 8: Missing frontline_student_id for Owen Diaz"
+    },
+    {
+      "code": "MISSING_GOAL_TEXT",
+      "entityType": "goal",
+      "row": 4,
+      "message": "Row 4: Missing goal_text for goal FL-G-5004"
+    },
+    {
+      "code": "ORPHAN_GOAL",
+      "entityType": "goal",
+      "row": 7,
+      "message": "Row 7: Goal FL-G-5009 references non-existent student FL-9999"
+    },
+    {
+      "code": "MISSING_GOAL_ID",
+      "entityType": "goal",
+      "row": 8,
+      "message": "Row 8: Missing frontline_goal_id"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "INCONSISTENT_GRADE_FORMAT",
+      "entityType": "student",
+      "row": 2,
+      "message": "Row 2: Grade 'Grade 6' normalized to 6"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 2,
+      "message": "Row 2: Disability 'SLD' normalized to 'Specific Learning Disability'"
+    },
+    {
+      "code": "INCONSISTENT_GRADE_FORMAT",
+      "entityType": "student",
+      "row": 3,
+      "message": "Row 3: Grade '04' normalized to 4"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 3,
+      "message": "Row 3: Disability 'OHI' normalized to 'Other Health Impairment'"
+    },
+    {
+      "code": "INCONSISTENT_GRADE_FORMAT",
+      "entityType": "student",
+      "row": 4,
+      "message": "Row 4: Grade '5th' normalized to 5"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 4,
+      "message": "Row 4: Disability 'AUT' normalized to 'Autism'"
+    },
+    {
+      "code": "MISSING_CASE_MANAGER_EMAIL",
+      "entityType": "student",
+      "row": 4,
+      "message": "Row 4: Missing case_manager_email for Maya Patel"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 5,
+      "message": "Row 5: Disability 'Specific learning disability' normalized to 'Specific Learning Disability'"
+    },
+    {
+      "code": "INVALID_EMAIL_FORMAT",
+      "entityType": "student",
+      "row": 6,
+      "message": "Row 6: Invalid email format 'casey.morgan(at)riverusd.org' for Dana Brooks"
+    },
+    {
+      "code": "DUPLICATE_STUDENT_ID_RESOLVED",
+      "entityType": "student",
+      "row": 7,
+      "message": "Row 7: Duplicate student ID 'FL-1001' (also in row 2). Resolved by keeping latest timestamp."
+    },
+    {
+      "code": "MISSING_BASELINE",
+      "entityType": "goal",
+      "row": 3,
+      "message": "Row 3: Missing baseline for goal FL-G-5002"
+    },
+    {
+      "code": "DUPLICATE_GOAL_ID_RESOLVED",
+      "entityType": "goal",
+      "row": 6,
+      "message": "Row 6: Duplicate goal ID 'FL-G-5001' (also in row 2). Resolved by keeping latest timestamp."
+    }
+  ],
+  "quarantineReasons": [
+    "Row 8: Missing frontline_student_id for Owen Diaz",
+    "Row 4: Missing goal_text for goal FL-G-5004",
+    "Row 7: Goal FL-G-5009 references non-existent student FL-9999",
+    "Row 8: Missing frontline_goal_id"
+  ]
+}

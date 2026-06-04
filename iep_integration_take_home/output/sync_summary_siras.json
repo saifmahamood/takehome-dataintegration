@@ -1,0 +1,98 @@
+{
+  "batchId": "sr-cdc585c7",
+  "sourceSystem": "siras_like",
+  "status": "applied_with_warnings",
+  "files": [
+    {
+      "path": "data/siras_like/current/siras_flat_export_2026-06-01.csv",
+      "rowsRead": 6
+    }
+  ],
+  "counts": {
+    "studentsRead": 4,
+    "studentsValid": 3,
+    "studentsInvalid": 1,
+    "goalsRead": 6,
+    "goalsValid": 5,
+    "goalsInvalid": 1,
+    "studentsCreated": 2,
+    "studentsUpdated": 1,
+    "studentsInactivated": 1,
+    "goalsCreated": 3,
+    "goalsUpdated": 2,
+    "goalsInactivated": 1
+  },
+  "criticalErrors": [
+    {
+      "code": "MISSING_STUDENT_ID",
+      "entityType": "student",
+      "row": 7,
+      "message": "Row 7: Missing Local Student ID for Jamie Fox"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "INCONSISTENT_NAME_FORMAT",
+      "entityType": "student",
+      "row": 2,
+      "message": "Row 2: Name 'STONE, HARPER' in LAST, FIRST format \u2014 normalized to 'Harper Stone'"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 2,
+      "message": "Row 2: Disability 'Autism Spectrum Disorder' normalized to 'Autism'"
+    },
+    {
+      "code": "DISABILITY_MISMATCH",
+      "entityType": "student",
+      "row": 3,
+      "message": "Row 3: Student SR-2001 has inconsistent disability labels: ['ASD', 'Autism Spectrum Disorder']"
+    },
+    {
+      "code": "DISABILITY_MISMATCH",
+      "entityType": "student",
+      "row": 4,
+      "message": "Row 4: Student SR-2001 has inconsistent disability labels: ['ASD', 'Autism Spectrum Disorder']"
+    },
+    {
+      "code": "INCONSISTENT_GRADE_FORMAT",
+      "entityType": "student",
+      "row": 5,
+      "message": "Row 5: Grade '06' normalized to 6"
+    },
+    {
+      "code": "MISSING_BASELINE",
+      "entityType": "goal",
+      "row": 5,
+      "message": "Row 5: Missing baseline for goal SR-2003:1:e5f9ded6"
+    },
+    {
+      "code": "UNPARSEABLE_DOB",
+      "entityType": "student",
+      "row": 6,
+      "message": "Row 6: Cannot parse DOB 'not-a-date' for Kayden Brooks"
+    },
+    {
+      "code": "INCONSISTENT_GRADE_FORMAT",
+      "entityType": "student",
+      "row": 6,
+      "message": "Row 6: Grade '5th' normalized to 5"
+    },
+    {
+      "code": "INCONSISTENT_DISABILITY_LABEL",
+      "entityType": "student",
+      "row": 6,
+      "message": "Row 6: Disability 'SLD' normalized to 'Specific Learning Disability'"
+    },
+    {
+      "code": "FUTURE_START_DATE",
+      "entityType": "goal",
+      "row": 6,
+      "message": "Row 6: Goal start date 2026-08-20 is after export date"
+    }
+  ],
+  "quarantineReasons": [
+    "Row 7: Missing Local Student ID for Jamie Fox"
+  ]
+}
